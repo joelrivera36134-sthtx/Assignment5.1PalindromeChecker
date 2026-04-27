@@ -1,0 +1,15 @@
+ /*decorate background in main body */
+body
+{
+    background-color: black;
+    color:whitesmoke;
+}
+
+h1 
+{
+    /*adds an underline to title on page */
+    text-decoration: underline;
+    /* Add some spacing and the color of the underline */
+    text-underline-offset: 8px; 
+    color: whitesmoke;
+}

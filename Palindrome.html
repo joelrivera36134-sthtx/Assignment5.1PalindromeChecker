@@ -1,0 +1,29 @@
+<!--Joel Rivera 04/26/2026-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--links css file for styling-->
+    <link rel = "stylesheet" href="Palindrome.css">
+    <!--links the js file for function of the site-->
+    <script src = "Palindrome.js"></script>
+    <title>Assignment 5.1 Palindrome</title>
+</head>
+<body>
+    <h1> Fun with Words </h1>
+
+    <!--create an input block with buttons-->
+    <form id = "strInput" onsubmit ="return false">
+         Palindrome?: <input type = "text" id = "initString">
+         <br><br>        
+         <input type = "submit" value = "Word Check" onclick = "strings()">
+         <input type="reset" value="Clear / Try Another" onclick="resetPage()">
+
+
+    </form>
+    <br>
+    <p id = "resultString"> </p>
+    
+</body>
+</html>
